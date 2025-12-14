@@ -1,0 +1,33 @@
+- A. Clasifica cinco actividades cotidianas según sean sincrónicas o asincrónicas.
+
+- Hacer un pastel, mientras se hornea el bizcocho puedes preparar la crema para decorarlo.
+- Al querer solicitar revision de unos examenes primero se debe solicitar la cita con el doctor.
+- Al encender el computador puedes ir acomodando el sitio de trabajo.
+- Atender a una entrevista de trabajo.
+- Medirse unos zapatos, ya que mientras se revisa la talla no se puede caminar.
+
+
+- B. Describe un ejemplo personal de código bloqueante aplicado a la vida diaria.
+
+El no poder dormir bien genera que no se pueda pensar con claridad y se olviden las cosas o no se comprendan.
+
+- C. Explica, con tus palabras, cómo el event loop evita que tu ejemplo del punto 2
+genere un bloqueo total.
+
+
+El event loop, permite que aunque no se haya dormido bien, se tienen que ejecutar tareas a lo largo del dia, sin importar que no se haya descansado bien
+
+- D. Crea un ejemplo cotidiano que represente un callback.
+
+Continuando el ejemplo anterior, cuando finalmente se logre descansar la mente “ejecuta” la función de recuperar energía y ahora si al dia siguiente pensar con claridad.
+
+
+- E. Crea un ejemplo cotidiano que represente una promesa.
+
+Se solicita a alguien que lleve un pedido, el indica que lo hara mas tarde, sin embargo, puede que no lo envie o que si lo envie, entonces se esta a la espera de que la promesa de llevar el pedido se cumpla.
+
+
+- F. Explica un ejemplo cotidiano que represente “esperar con intención”, similar a
+Async/Await.
+
+planear un cumpleaños, se requiere una torta para celebrar, se pide al pastelero que la realice o bien que la envie al sitio de la celebracion, mientras que llega la torta se prepara la mesa, los utencilios para comer, la decoracion y demas, en lo que realizas eso estas pendiente del llamado del pastelero y cuando llegue abra terminado la espera y se puede disfrutar de la torta.
